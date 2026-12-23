@@ -428,7 +428,7 @@ if __name__ == "__main__":
 
     action = "none"
     net_pose = HumanPoseEstimation(device_name="GPU")
-    step = "nigga"  # remember
+    step = "init"  # remember
     f_cnt = 0
     step2 = "dead"  # remember
     ax, ay, az, bx, by, bz = 0, 0, 0, 0, 0, 0
@@ -699,7 +699,7 @@ if __name__ == "__main__":
                             if i == 1: b2 += 1
                             if i == 2: b3 += 1
                             
-                            print("nigga value",TTT)
+                            print("debug value",TTT)
                             print("b1",b1,"b2",b2,"b3",b3)
                         else:
                             v = s_c[i]

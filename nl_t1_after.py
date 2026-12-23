@@ -767,7 +767,7 @@ if __name__ == "__main__":
                     say("walk")
 
                     
-                    if action == "go11": action="nigga"
+                    if action == "go11": action="approach"
                     else: action = "front"
                     min_d = 999999999
                     # break
@@ -811,10 +811,10 @@ if __name__ == "__main__":
             move(x, z)
 
             if d <= 900 and d != -1 and d != 0 and cx != 0 and cy != 0:
-                action="nigga"
+                action="approach"
                 time.sleep(1)
                 
-        if action == "nigga":
+        if action == "approach":
             speed = 0.2
             timems = round(450) // speed // 10
             print(timems)
